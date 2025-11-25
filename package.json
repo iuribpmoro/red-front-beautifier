@@ -4,7 +4,7 @@
   "description": "A utility to beautify frontend code",
   "main": "index.js",
   "scripts": {
-    "preinstall": "bash preinstall.sh"
+    "preinstall": "node preinstall.js"
   },
   "keywords": [
     "beautifier",
